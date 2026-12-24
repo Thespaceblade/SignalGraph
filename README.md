@@ -1,11 +1,10 @@
-# SignalGraph
-Quantitative Information Flow Across Prediction Markets
+<h1 align="center">SignalGraph</h1>
 
-SignalGraph is a quantitative research framework for studying information
-propagation and probabilistic consistency across related prediction markets. It
-analyzes lead-lag relationships, constructs synthetic probabilities from
-constituent markets, and tests whether temporary cross-market dislocations
-predict future price convergence.
+<p align="center">Quantitative information flow across prediction markets.</p>
+
+<img src=".github/images/banner.png" width="100%" alt="SignalGraph">
+
+A research framework for studying how information spreads between related prediction markets. It measures lead-lag relationships, builds synthetic probabilities from constituent markets, and tests whether temporary dislocations predict convergence.
 
 This is **not** a generic stock predictor, election tip sheet, or AI trading bot.
 

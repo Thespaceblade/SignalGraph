@@ -1,8 +1,10 @@
-<h1 align="center">SignalGraph</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="SignalGraph: how information moves between prediction markets">
+</picture>
 
 <p align="center">Quantitative information flow across prediction markets.</p>
-
-<img src=".github/images/banner.png" width="100%" alt="SignalGraph">
 
 A research framework for studying how information spreads between related prediction markets. It measures lead-lag relationships, builds synthetic probabilities from constituent markets, and tests whether temporary dislocations predict convergence.
 
